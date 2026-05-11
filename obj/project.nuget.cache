@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "kjP1+73WvrU=",
+  "success": true,
+  "projectFilePath": "D:\\Antonio\\Programing\\Programing_Project\\.NET\\C#\\TaskManager\\TaskManager\\TaskManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anton\\.nuget\\packages\\system.diagnostics.performancecounter\\10.0.7\\system.diagnostics.performancecounter.10.0.7.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Diagnostics.PerformanceCounter will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "D:\\Antonio\\Programing\\Programing_Project\\.NET\\C#\\TaskManager\\TaskManager\\TaskManager.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Antonio\\Programing\\Programing_Project\\.NET\\C#\\TaskManager\\TaskManager\\TaskManager.csproj",
+      "libraryId": "System.Diagnostics.PerformanceCounter",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="TaskManager.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="RefreshSpeed" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">1000</Value>
+    </Setting>
+    <Setting Name="StartNewProcessName" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">explorer.exe</Value>
+    </Setting>
+    <Setting Name="StartNewProcessShellExecute" Type="System.Boolean" Scope="Application">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="StartNewProcessArguments" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">shell:::{2559a1f3-21d7-11d4-bdaf-00c04f60b9f0}</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
