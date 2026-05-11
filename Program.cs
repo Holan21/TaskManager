@@ -10,7 +10,7 @@ namespace TaskManager
         [STAThread]
         static void Main()
         {
-            ResourceProvider.SetLanguage("en");
+            ResourceProvider.SetLanguage("ne");
             ApplicationConfiguration.Initialize();
             Application.Run(new MainForm());
         }

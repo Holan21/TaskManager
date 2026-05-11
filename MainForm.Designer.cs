@@ -1,4 +1,5 @@
 ﻿using TaskManager.Enums;
+using TaskManager.Extensions;
 using TaskManager.Properties;
 using TaskManager.ViewModels;
 
@@ -41,7 +42,7 @@ namespace TaskManager
             LowToolStripMenuItem = new ToolStripMenuItem();
             StopToolStripMenuItem = new ToolStripMenuItem();
             ProcessPanel = new Panel();
-            ProcesView = new ListView();
+            ProcessView = new ListView();
             NameHeader = new ColumnHeader();
             PIBHeader = new ColumnHeader();
             StatusHeader = new ColumnHeader();
@@ -142,27 +143,26 @@ namespace TaskManager
             // 
             // ProcessPanel
             // 
-            ProcessPanel.Controls.Add(ProcesView);
+            ProcessPanel.Controls.Add(ProcessView);
             resources.ApplyResources(ProcessPanel, "ProcessPanel");
             ProcessPanel.Name = "ProcessPanel";
             // 
-            // ProcesView
+            // ProcessView
             // 
-            ProcesView.AllowColumnReorder = true;
-            ProcesView.Columns.AddRange(new ColumnHeader[] { NameHeader, PIBHeader, StatusHeader, MemoryHeader });
-            resources.ApplyResources(ProcesView, "ProcesView");
-            ProcesView.FullRowSelect = true;
-            ProcesView.GridLines = true;
-            ProcesView.HideSelection = true;
-            ProcesView.MultiSelect = false;
-            ProcesView.Name = "ProcesView";
-            ProcesView.TabStop = false;
-            ProcesView.UseCompatibleStateImageBehavior = false;
-            ProcesView.View = View.Details;
-            ProcesView.VirtualMode = true;
-            ProcesView.RetrieveVirtualItem += ProcesView_RetrieveVirtualItem;
-            ProcesView.SearchForVirtualItem += ProcesView_SearchForVirtualItem;
-            ProcesView.SelectedIndexChanged += ProcesView_SelectedIndexChanged;
+            ProcessView.AllowColumnReorder = true;
+            ProcessView.Columns.AddRange(new ColumnHeader[] { NameHeader, PIBHeader, StatusHeader, MemoryHeader });
+            resources.ApplyResources(ProcessView, "ProcessView");
+            ProcessView.FullRowSelect = true;
+            ProcessView.GridLines = true;
+            ProcessView.HideSelection = true;
+            ProcessView.MultiSelect = false;
+            ProcessView.Name = "ProcessView";
+            ProcessView.TabStop = false;
+            ProcessView.UseCompatibleStateImageBehavior = false;
+            ProcessView.View = View.Details;
+            ProcessView.VirtualMode = true;
+            ProcessView.RetrieveVirtualItem += ProcessView_RetrieveVirtualItem;
+            ProcessView.SelectedIndexChanged += ProcesView_SelectedIndexChanged;
             // 
             // NameHeader
             // 
@@ -234,7 +234,7 @@ namespace TaskManager
         private Panel ProcessPanel;
         private Panel BottonPanel;
         private Button EndTaskButton;
-        private ListView ProcesView;
+        private ListView ProcessView;
         private ColumnHeader NameHeader;
         private ColumnHeader PIBHeader;
         private ColumnHeader StatusHeader;

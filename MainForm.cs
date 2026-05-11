@@ -4,6 +4,7 @@ using System.Globalization;
 using System.Reflection;
 using TaskManager.Data;
 using TaskManager.Enums;
+using TaskManager.Extensions;
 using TaskManager.Models;
 using TaskManager.Properties;
 using TaskManager.Services;
@@ -21,21 +22,22 @@ public partial class MainForm : Form
     public MainForm()
     {
         InitializeComponent();
-        EnableDoubleBuffering(ProcesView);
         _settings = Settings.Default;
     }
 
     private void MainForm_Load(object sender, EventArgs e)
     {
         _mainViewModel.RefreshSpeed = (RefreshSpeed)_settings.RefreshSpeed;
+
         UpdateRefreshMenu();
+        ProcessView.EnableDoubleBuffering();
         if (!BackgroundWorker.IsBusy)
             BackgroundWorker.RunWorkerAsync();
 
         UpdateProcessView(_mainViewModel.GetProcessInfo());
     }
 
-    private void ProcesView_RetrieveVirtualItem(object sender, RetrieveVirtualItemEventArgs e)
+    private void ProcessView_RetrieveVirtualItem(object sender, RetrieveVirtualItemEventArgs e)
     {
         if (e.ItemIndex >= _currentSnapshot.Length)
         {
@@ -43,30 +45,20 @@ public partial class MainForm : Form
             return;
         }
 
-        var p = _currentSnapshot[e.ItemIndex];
+        var process = _currentSnapshot[e.ItemIndex];
 
-        var item = new ListViewItem(p.Name);
-        
-        item.Tag = p.Id;
-        item.SubItems.Add(p.Id.ToString());
-        item.SubItems.Add(p.Status);
-        item.SubItems.Add($"{(p.MemoryBytes / 1024.0 / 1024.0):0.0}");
-
-        e.Item = item;
+        e.Item = ProcessViewAddItem(process);
     }
 
-    private void ProcesView_SearchForVirtualItem(object sender, SearchForVirtualItemEventArgs e)
+    private ListViewItem ProcessViewAddItem(ProcessInfo process)
     {
-        if (string.IsNullOrWhiteSpace(e.Text))
-        {
-            e.Index = -1;
-            return;
-        }
+        var item = new ListViewItem(process.Name);
 
-        int index = Array.FindIndex(_currentSnapshot, p =>
-            p.Name.IndexOf(e.Text, StringComparison.OrdinalIgnoreCase) >= 0);
-
-        e.Index = index;
+        item.Tag = process.Id;
+        item.SubItems.Add(process.Id.ToString());
+        item.SubItems.Add(process.Status);
+        item.SubItems.Add($"{(process.MemoryBytes / 1024.0 / 1024.0):0.0}");
+        return item;
     }
 
     private void UpdateRefreshMenu()
@@ -121,32 +113,32 @@ public partial class MainForm : Form
 
     private void UpdateProcessView(ProcessInfo[] snapshot)
     {
-        if (snapshot == null || ProcesView.IsDisposed || ProcesView.Disposing) return;
+        if (snapshot == null || ProcessView.IsDisposed || ProcessView.Disposing) return;
 
-        if (ProcesView.InvokeRequired)
+        if (ProcessView.InvokeRequired)
         {
             Invoke(new Action(() => UpdateProcessView(snapshot)));
             return;
         }
 
         int? selectedPid = null;
-        if (ProcesView.SelectedIndices.Count > 0)
+        if (ProcessView.SelectedIndices.Count > 0)
         {
-            int idx = ProcesView.SelectedIndices[0];
+            int idx = ProcessView.SelectedIndices[0];
             if (idx < _currentSnapshot.Length)
                 selectedPid = _currentSnapshot[idx].Id;
         }
 
         int? topItemPid = null;
-        if (ProcesView.TopItem != null && ProcesView.TopItem.Index < _currentSnapshot.Length)
-            topItemPid = _currentSnapshot[ProcesView.TopItem.Index].Id;
+        if (ProcessView.TopItem != null && ProcessView.TopItem.Index < _currentSnapshot.Length)
+            topItemPid = _currentSnapshot[ProcessView.TopItem.Index].Id;
 
-        int topIndex = ProcesView.TopItem?.Index ?? 0;
+        int topIndex = ProcessView.TopItem?.Index ?? 0;
 
         _currentSnapshot = snapshot ?? Array.Empty<ProcessInfo>();
 
-        ProcesView.VirtualListSize = _currentSnapshot.Length;
-        ProcesView.Invalidate();
+        ProcessView.VirtualListSize = _currentSnapshot.Length;
+        ProcessView.Invalidate();
 
         Counter.Text = _currentSnapshot.Length.ToString(CultureInfo.InvariantCulture);
 
@@ -175,9 +167,9 @@ public partial class MainForm : Form
 
     private void EndTaskButton_Click(object sender, EventArgs e)
     {
-        if (ProcesView.SelectedIndices.Count == 0) return;
+        if (ProcessView.SelectedIndices.Count == 0) return;
 
-        int selectedIndex = ProcesView.SelectedIndices[0];
+        int selectedIndex = ProcessView.SelectedIndices[0];
 
         if (selectedIndex >= 0 && selectedIndex < _currentSnapshot.Length)
         {
@@ -206,15 +198,7 @@ public partial class MainForm : Form
         }
     }
 
-    private static void EnableDoubleBuffering(Control control)
-    {
-        try
-        {
-            var prop = typeof(Control).GetProperty("DoubleBuffered", BindingFlags.Instance | BindingFlags.NonPublic);
-            prop?.SetValue(control, true);
-        }
-        catch { }
-    }
+
 
     private void ProcesView_SelectedIndexChanged(object sender, EventArgs e)
     {

@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -117,22 +117,44 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="MainViewModelBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing">
+  <metadata name="MainViewModelBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
-  </data>
-  <data name="BackgroundWorker.TrayLocation" type="System.Drawing.Point, System.Drawing">
+  </metadata>
+  <metadata name="BackgroundWorker.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>234, 17</value>
+  </metadata>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Counter.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
-  <data name="MainMenuStrip.TrayLocation" type="System.Drawing.Point, System.Drawing">
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="Counter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 10</value>
+  </data>
+  <data name="Counter.Size" type="System.Drawing.Size, System.Drawing">
+    <value>13, 15</value>
+  </data>
+  <data name="Counter.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="Counter.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;Counter.Name" xml:space="preserve">
+    <value>Counter</value>
+  </data>
+  <data name="&gt;&gt;Counter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Counter.Parent" xml:space="preserve">
+    <value>BottonPanel</value>
+  </data>
+  <data name="&gt;&gt;Counter.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <metadata name="MainMenuStrip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>390, 17</value>
-  </data>
-  <data name="FileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>37, 19</value>
-  </data>
-  <data name="FileToolStripMenuItem.Text" xml:space="preserve">
-    <value>File</value>
-  </data>
+  </metadata>
   <data name="StartToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>176, 22</value>
   </data>
@@ -145,23 +167,17 @@
   <data name="ExitToolStripMenuItem.Text" xml:space="preserve">
     <value>Exit</value>
   </data>
-  <data name="ShowToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>44, 19</value>
+  <data name="FileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 19</value>
   </data>
-  <data name="ShowToolStripMenuItem.Text" xml:space="preserve">
-    <value>View</value>
+  <data name="FileToolStripMenuItem.Text" xml:space="preserve">
+    <value>File</value>
   </data>
   <data name="RefreshNowToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>147, 22</value>
   </data>
   <data name="RefreshNowToolStripMenuItem.Text" xml:space="preserve">
     <value>Refresh now</value>
-  </data>
-  <data name="RefreshSpeedToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>147, 22</value>
-  </data>
-  <data name="RefreshSpeedToolStripMenuItem.Text" xml:space="preserve">
-    <value>Refresh speed</value>
   </data>
   <data name="HighToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>118, 22</value>
@@ -187,60 +203,17 @@
   <data name="StopToolStripMenuItem.Text" xml:space="preserve">
     <value>Stop</value>
   </data>
-  <data name="NameHeader.Text" xml:space="preserve">
-    <value>Name</value>
+  <data name="RefreshSpeedToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>147, 22</value>
   </data>
-  <data name="StatusHeader.Text" xml:space="preserve">
-    <value>Status</value>
+  <data name="RefreshSpeedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Refresh speed</value>
   </data>
-  <data name="MemoryHeader.Text" xml:space="preserve">
-    <value>Memory MB</value>
+  <data name="ShowToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 19</value>
   </data>
-  <data name="EndTaskButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>705, 6</value>
-  </data>
-  <data name="EndTaskButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>100, 23</value>
-  </data>
-  <data name="EndTaskButton.Text" xml:space="preserve">
-    <value>End task</value>
-  </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>Task Manager</value>
-  </data>
-  <data name="ProcessStatusRunning" xml:space="preserve">
-    <value>Running</value>
-  </data>
-  <data name="ProcessStatusNotResponding" xml:space="preserve">
-    <value>Not Responding</value>
-  </data>
-  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Counter.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="Counter.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 10</value>
-  </data>
-  <data name="Counter.Size" type="System.Drawing.Size, System.Drawing">
-    <value>13, 15</value>
-  </data>
-  <data name="Counter.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="Counter.Text" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;Counter.Name" xml:space="preserve">
-    <value>Counter</value>
-  </data>
-  <data name="&gt;&gt;Counter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;Counter.Parent" xml:space="preserve">
-    <value>BottonPanel</value>
-  </data>
-  <data name="&gt;&gt;Counter.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="ShowToolStripMenuItem.Text" xml:space="preserve">
+    <value>View</value>
   </data>
   <data name="MainMenuStrip.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
@@ -266,6 +239,9 @@
   <data name="&gt;&gt;MainMenuStrip.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
+  <data name="NameHeader.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
   <data name="NameHeader.Width" type="System.Int32, mscorlib">
     <value>220</value>
   </data>
@@ -279,11 +255,17 @@
   <data name="PIBHeader.Width" type="System.Int32, mscorlib">
     <value>70</value>
   </data>
+  <data name="StatusHeader.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
   <data name="StatusHeader.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
     <value>Center</value>
   </data>
   <data name="StatusHeader.Width" type="System.Int32, mscorlib">
     <value>110</value>
+  </data>
+  <data name="MemoryHeader.Text" xml:space="preserve">
+    <value>Memory MB</value>
   </data>
   <data name="MemoryHeader.TextAlign" type="System.Windows.Forms.HorizontalAlignment, System.Windows.Forms">
     <value>Center</value>
@@ -291,28 +273,28 @@
   <data name="MemoryHeader.Width" type="System.Int32, mscorlib">
     <value>110</value>
   </data>
-  <data name="ProcesView.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+  <data name="ProcessView.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
-  <data name="ProcesView.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="ProcessView.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
   </data>
-  <data name="ProcesView.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="ProcessView.Size" type="System.Drawing.Size, System.Drawing">
     <value>817, 423</value>
   </data>
-  <data name="ProcesView.TabIndex" type="System.Int32, mscorlib">
+  <data name="ProcessView.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
-  <data name="&gt;&gt;ProcesView.Name" xml:space="preserve">
-    <value>ProcesView</value>
+  <data name="&gt;&gt;ProcessView.Name" xml:space="preserve">
+    <value>ProcessView</value>
   </data>
-  <data name="&gt;&gt;ProcesView.Type" xml:space="preserve">
+  <data name="&gt;&gt;ProcessView.Type" xml:space="preserve">
     <value>System.Windows.Forms.ListView, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;ProcesView.Parent" xml:space="preserve">
+  <data name="&gt;&gt;ProcessView.Parent" xml:space="preserve">
     <value>ProcessPanel</value>
   </data>
-  <data name="&gt;&gt;ProcesView.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;ProcessView.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="ProcessPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
@@ -342,8 +324,17 @@
   <data name="EndTaskButton.Enabled" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
+  <data name="EndTaskButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>705, 6</value>
+  </data>
+  <data name="EndTaskButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
   <data name="EndTaskButton.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
+  </data>
+  <data name="EndTaskButton.Text" xml:space="preserve">
+    <value>End task</value>
   </data>
   <data name="&gt;&gt;EndTaskButton.Name" xml:space="preserve">
     <value>EndTaskButton</value>
@@ -381,9 +372,9 @@
   <data name="&gt;&gt;BottonPanel.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="$this.Localizable" type="System.Boolean, mscorlib">
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
-  </data>
+  </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
     <value>7, 15</value>
   </data>
@@ -395,6 +386,9 @@
   </data>
   <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>Disable</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Task Manager</value>
   </data>
   <data name="&gt;&gt;MainViewModelBindingSource.Name" xml:space="preserve">
     <value>MainViewModelBindingSource</value>
@@ -497,17 +491,5 @@
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="KillProcessText" xml:space="preserve">
-    <value>Kill the process {0} (PIB:{1})</value>
-  </data>
-  <data name="KillProcessCaption" xml:space="preserve">
-    <value>Are you sure?</value>
-  </data>
-  <data name="KillProcessErrorCaption" xml:space="preserve">
-    <value>Something went wrong</value>
-  </data>
-  <data name="KillProcessErrorText" xml:space="preserve">
-    <value>Can`t kill the process {0} (PIB:{1})</value>
   </data>
 </root>
